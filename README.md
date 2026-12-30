@@ -2,6 +2,8 @@
 
 A virtual reality rage room for Meta Quest. Pick up a bat, choose your soundtrack, and smash as much as you can before the clock runs out. The point is to have fun and let off steam in the safest way possible, with no broken glass and nothing to clean up.
 
+![The Rage Room: a fridge, microwave, crate, TV, table and dishes waiting to be smashed, with the bat in the middle](Docs/screenshot.png)
+
 ## How to play
 
 1. **Grab the bat.** You start the game holding a bat.
